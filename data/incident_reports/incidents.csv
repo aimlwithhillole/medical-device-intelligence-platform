@@ -1,0 +1,31 @@
+incident_id,device_type,manufacturer,failure_mode,severity,date,description
+INC-001,Infusion Pump,MedFlow Systems,Battery Failure,High,2025-01-14,Pump stopped delivering medication mid-infusion after battery indicator falsely showed full charge; patient noticed alarm silence and manually alerted staff.
+INC-002,Infusion Pump,MedFlow Systems,Battery Failure,Medium,2025-02-03,Battery drained faster than expected during a 6-hour infusion, triggering a low-battery alarm 90 minutes earlier than rated runtime.
+INC-003,Infusion Pump,CarePoint Devices,Software Crash,High,2025-01-22,Pump screen froze during rate adjustment; device required a full power cycle to resume, interrupting medication delivery for approximately four minutes.
+INC-004,Infusion Pump,CarePoint Devices,Mechanical Jam,Medium,2025-03-11,Tubing occlusion sensor failed to detect a kink, causing under-delivery of fluid for roughly 20 minutes before a nurse noticed.
+INC-005,Infusion Pump,MedFlow Systems,Alarm Malfunction,Low,2025-03-18,Occlusion alarm triggered falsely three times in one shift with no actual blockage present, according to nursing staff review.
+INC-006,Insulin Pump,GlucoTech,Software Crash,Critical,2025-01-09,Pump firmware crashed and reverted to default basal rate without alerting the patient, resulting in a missed bolus dose.
+INC-007,Insulin Pump,GlucoTech,Battery Failure,Medium,2025-02-14,Pump shut down unexpectedly with battery reported at 40 percent charge on the companion app.
+INC-008,Insulin Pump,GlucoTech,Connector Failure,Medium,2025-02-27,Infusion set connector disconnected during normal movement, halting insulin delivery for an estimated 45 minutes.
+INC-009,Insulin Pump,NovaCare Medical,Calibration Drift,High,2025-03-02,Continuous glucose sensor paired with the pump reported readings 30 mg/dL below lab reference values over a two-day period.
+INC-010,Insulin Pump,NovaCare Medical,Alarm Malfunction,Low,2025-03-25,Occlusion alarm did not trigger despite a confirmed line blockage found during a routine site change.
+INC-011,Ventilator,PulmoTech,Software Crash,Critical,2025-01-05,Ventilator display went blank for 12 seconds during a mode switch; backup mechanical alarm sounded, staff manually bagged the patient during recovery.
+INC-012,Ventilator,PulmoTech,Overheating,Medium,2025-02-08,Internal temperature warning triggered after four hours of continuous use in a warm room; device throttled performance until cooled.
+INC-013,Ventilator,AirLogic Health,Alarm Malfunction,High,2025-01-30,Low tidal volume alarm failed to trigger despite tubing disconnection, discovered during a routine check by respiratory therapist.
+INC-014,Ventilator,AirLogic Health,Mechanical Jam,Medium,2025-03-06,Exhalation valve stuck partially closed, causing elevated airway pressure readings that required valve replacement.
+INC-015,Ventilator,PulmoTech,Connector Failure,High,2025-03-20,Oxygen supply connector loosened during patient transport, causing a brief drop in delivered FiO2 before being noticed and corrected.
+INC-016,Pacemaker,CardioSync,Battery Failure,Critical,2025-01-11,Remote monitoring flagged battery depletion nine months ahead of projected end-of-life, prompting urgent device replacement.
+INC-017,Pacemaker,CardioSync,Software Crash,High,2025-02-19,Programmer software crashed mid-interrogation, requiring a second session to complete device parameter review.
+INC-018,Pacemaker,HeartLine Medical,Calibration Drift,Medium,2025-02-24,Lead impedance readings drifted outside expected range over three months, flagged during a routine remote check.
+INC-019,Pacemaker,HeartLine Medical,Connector Failure,High,2025-03-14,Lead connector showed intermittent contact during interrogation, correlated with occasional pacing inhibition noted in device logs.
+INC-020,Defibrillator,CardioSync,Battery Failure,High,2025-01-17,Self-test failure reported low battery capacity below the safety threshold two months after last routine inspection.
+INC-021,Defibrillator,ShockGuard,Software Crash,Critical,2025-02-01,Unit failed to complete a shock delivery sequence during a simulated test after a firmware update, requiring rollback to the previous version.
+INC-022,Defibrillator,ShockGuard,Alarm Malfunction,Medium,2025-02-21,Self-check alarm sounded intermittently overnight with no fault code logged; resolved after a full reset.
+INC-023,Defibrillator,CardioSync,Mechanical Jam,Low,2025-03-09,Pad connector latch was stiff and difficult to seat fully, noted during monthly equipment check.
+INC-024,Patient Monitor,VitalWatch,Software Crash,Medium,2025-01-25,Central monitoring station lost connection to a bedside unit for approximately 90 seconds during a software update rollout.
+INC-025,Patient Monitor,VitalWatch,Alarm Malfunction,High,2025-02-06,SpO2 alarm threshold reset to default settings after a power cycle, delaying alert for a genuine desaturation event.
+INC-026,Patient Monitor,MonitorPlus,Calibration Drift,Medium,2025-02-28,Non-invasive blood pressure readings trended 8-10 mmHg higher than manual cuff measurements over a single shift.
+INC-027,Patient Monitor,MonitorPlus,Connector Failure,Low,2025-03-15,ECG lead connector required repeated reseating to maintain a stable waveform throughout the shift.
+INC-028,Patient Monitor,VitalWatch,Overheating,Low,2025-03-22,Device casing became noticeably warm during extended continuous use, though performance was not affected.
+INC-029,Infusion Pump,CarePoint Devices,Battery Failure,Medium,2025-03-28,Battery failed to hold charge overnight while docked, requiring replacement of the battery pack.
+INC-030,Ventilator,AirLogic Health,Software Crash,High,2025-03-30,Device rebooted unexpectedly during a settings change; backup ventilation protocol was initiated per hospital procedure.
